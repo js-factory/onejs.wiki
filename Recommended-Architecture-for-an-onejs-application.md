@@ -1,0 +1,1 @@
+![Onejs Architecture](https://github.com/js-factory/resources/blob/master/webapp.png)
