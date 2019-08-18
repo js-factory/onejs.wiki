@@ -17,4 +17,4 @@ Tools such as serviceworker can be used to precache the resource required to opt
 
 Further Server push, new content compression type such as brotli, browser preload, pre-connect, prefetch can be used to optimize OnScreen content. 
 
-> You would never appreciate a shopkeeper if he adds an extra item in your bag and asks you to pay for it. Similarily as a developer, you should never download an extra byte that the user did not ask for. 
+> You would never appreciate a shopkeeper if he adds an extra item in your bag and asks you to pay for it. Similarily as a developer, you should never download an extra byte that the user did not ask for.
